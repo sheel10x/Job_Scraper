@@ -1,296 +1,535 @@
 # 🟦 Indeed — India Roles
-*Last updated: 2026-12-29 07:44 UTC*
+*Last updated: 2026-12-29 21:56 UTC*
 
-**45 new role(s)** since last run · 98 total in last 24h
+**85 new role(s)** since last run · 110 total in last 24h
 
-### [Data Analyst](https://in.indeed.com/viewjob?jk=0a4743a151919270) — Avexa Infotech Private Limited
-- 📍 **Location:** KL, India
-- 💰 **Salary:** $20k–$25k/mo
+### [Data Analyst](https://in.indeed.com/viewjob?jk=09c16bcdb9582479) — Magic Infomedia
+- 📍 **Location:** DL, India
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [Data Analyst](https://in.indeed.com/viewjob?jk=3098d99f172d43d3) — Kemin Industries India Pvt Ltd
-- 📍 **Location:** TN, India
-- 💰 **Salary:** $15k–$25k/mo
+### [Data Analyst](https://in.indeed.com/viewjob?jk=89aeae7175ca9a3a) — Meraki
+- 📍 **Location:** GJ, India
+- 💰 **Salary:** $18k–$30k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [Data Analyst](https://in.indeed.com/viewjob?jk=d4259748327f309b) — Love over coffee
-- 📍 **Location:** RJ, India
-- 💰 **Salary:** $15k–$20k/mo
+### [DATA ANALYST](https://in.indeed.com/viewjob?jk=4165576500cd0052) — KILONEWTONS
+- 📍 **Location:** KA, India
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [Data Analyst trainer](https://in.indeed.com/viewjob?jk=31492552c4772c28) — TecXpeed Solutions LLP
-- 📍 **Location:** TN, India
-- 💰 **Salary:** $1000–$2000/day
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-28
-
-### [Business Analyst](https://in.indeed.com/viewjob?jk=9357a6b658f7dd12) — Zartek Technologies
-- 📍 **Location:** KL, India
-- 💰 **Salary:** $25k–$35k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Business Analyst](https://in.indeed.com/viewjob?jk=277edf85260cd522) — Netmaxims Technologies Pvt. Ltd.
+### [Research & Data Analyst – ESG & Market Insights](https://in.indeed.com/viewjob?jk=eb93f5ce60ff51f3) — CRISIL
 - 📍 **Location:** HR, India
 - **Work mode:** On-site
-- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [Business Analyst](https://in.indeed.com/viewjob?jk=ba842c43aa2e5321) — Louis Dreyfus Company
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Business Data Analyst - Counter Party Credit Risk](https://in.indeed.com/viewjob?jk=f0010621a8f55f5c) — Luxoft
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-29
-
-### [Sr. Business Analyst](https://in.indeed.com/viewjob?jk=4c2a6a445297852d) — Shipco IT Pvt. Ltd.
-- 📍 **Location:** MH, India
+### [Business Analyst](https://in.indeed.com/viewjob?jk=5937045562900d29) — Magic Infomedia
+- 📍 **Location:** DL, India
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [Associate E commerce Business Analyst](https://in.indeed.com/viewjob?jk=35b3a1b0422367ec) — Accrete Globus Technology
-- 📍 **Location:** KA, India
-- 💰 **Salary:** $300k–$400k/yr
+### [Business Analyst](https://in.indeed.com/viewjob?jk=e127499dfd5f21a2) — HP Telecom India Ltd
+- 📍 **Location:** DL, India
+- 💰 **Salary:** $500k–$600k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [Data Analyst Intern](https://in.indeed.com/viewjob?jk=9bc7c9ec3577e096) — Schoenen DIS LLP
-- 📍 **Location:** TN, India
+### [Business Analyst Intern (AI Tools)](https://in.indeed.com/viewjob?jk=e724995de8dff3d1) — HackerKernel
+- 📍 **Location:** MP, India
+- 💰 **Salary:** $5000–$8000/mo
 - **Work mode:** On-site
-- **Job type:** internship
-- 🕒 **Posted:** 2026-12-29
-
-### [Data Engineer (Snowflake)](https://in.indeed.com/viewjob?jk=0c5a35a0ccb4ee9c) — Netstratum Technologies
-- 📍 **Location:** KL, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Data Engineer](https://in.indeed.com/viewjob?jk=986bf2ecf7163809) — Technology Next
-- 📍 **Location:** UP, India
-- 💰 **Salary:** $80k–$90k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-29
-
-### [Data Engineer](https://in.indeed.com/viewjob?jk=4836407b50b1ea9d) — Louis Dreyfus Company
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Sr. Data Engineer](https://in.indeed.com/viewjob?jk=24d6fd96575caef6) — Cito Techno
-- 📍 **Location:** KA, India
-- 💰 **Salary:** $800–$900/hr
-- **Work mode:** Remote in-state eligible
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-29
-
-### [Data Engineer](https://in.indeed.com/viewjob?jk=7455c65508e85f14) — Kyndryl
-- 📍 **Location:** UP, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Data Engineer – Azure Data Platform](https://in.indeed.com/viewjob?jk=ea1ec00de9aa5114) — Kyndryl
-- 📍 **Location:** TN, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Software Engineer, BI Platform](https://in.indeed.com/viewjob?jk=8edfa749fb84de8d) — Thomson Reuters
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Junior Software Developer](https://in.indeed.com/viewjob?jk=50932fc34cd25149) — Vrik Pharma
-- 📍 **Location:** GJ, India
-- 💰 **Salary:** $10k–$20k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Junior Software Developer](https://in.indeed.com/viewjob?jk=b71af8c306314cc2) — TestRight Nanosystems Private Limited
-- 📍 **Location:** UP, India
-- 💰 **Salary:** $25k–$50k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Associate Software Engineer](https://in.indeed.com/viewjob?jk=7d288e17c5d3126d) — Twopir Consulting Pvt. Ltd
-- 📍 **Location:** MH, India
-- 💰 **Salary:** $300k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Fresher Software Developer](https://in.indeed.com/viewjob?jk=2d6385e60c238f9d) — Rezifi
-- 📍 **Location:** Remote, India
-- 💰 **Salary:** $800k–$1000k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Software Developer](https://in.indeed.com/viewjob?jk=c6ddeb8bd0834890) — WalkingTree Technologies
-- 📍 **Location:** TS, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Software Developer](https://in.indeed.com/viewjob?jk=2c6652d30e0c1e6e) — Kemin Industries India Pvt Ltd
-- 📍 **Location:** TN, India
-- 💰 **Salary:** $15k–$25k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Software Developer](https://in.indeed.com/viewjob?jk=1b9c13eb3ad45c24) — Nevitech Data Solutions Pvt Ltd
-- 📍 **Location:** KL, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Software Developer](https://in.indeed.com/viewjob?jk=f235cfd2976fb860) — Dynamic softlink
-- 📍 **Location:** GJ, India
-- 💰 **Salary:** $144k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-28
-
-### [Associate Software Engineer](https://in.indeed.com/viewjob?jk=9516acabe13a9d01) — General Mills
-- 📍 **Location:** MH, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [POSH Consultant – External Committee Member (Fresher)](https://in.indeed.com/viewjob?jk=b7a76c2d3a119b3f) — Miror Therapeutics Pvt Ltd
-- 📍 **Location:** KA, India
-- 💰 **Salary:** $5000–$8000/hr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-29
-
-### [Consultant Dermatologist](https://in.indeed.com/viewjob?jk=6e48773f91d4a6f1) — KOLORS HEALTHCARE INDIA PRIVATE LIMITED
-- 📍 **Location:** AP, India
-- 💰 **Salary:** $90k–$120k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [SAP SD Consultant](https://in.indeed.com/viewjob?jk=8c5002012a3f673e) — BURAK METERING PRIVATE LIMITED
-- 📍 **Location:** MH, India
-- 💰 **Salary:** $444k–$1760k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Servicenow functional consultant](https://in.indeed.com/viewjob?jk=12161e1e9451498c) — Blue Ocean Systems Infotech Pvt. Ltd.
-- 📍 **Location:** Remote, India
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-29
-
-### [Travel Consultant](https://in.indeed.com/viewjob?jk=0dd61953d0be110c) — Trip Jack Pvt Ltd
-- 📍 **Location:** TN, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-29
-
-### [SAP Basis Consultant](https://in.indeed.com/viewjob?jk=b16d4e4f1db09384) — FortekServices
-- 📍 **Location:** MH, India
-- 💰 **Salary:** $444k–$1760k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Associate Consultant](https://in.indeed.com/viewjob?jk=b2fe5f663ccd5c6b) — KPMG
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Cyber Strategy & Risk - Associate Consultant](https://in.indeed.com/viewjob?jk=4417bbf4fc1ff683) — KPMG
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Associate Consultant - FDD](https://in.indeed.com/viewjob?jk=58f0035b9c591b32) — KPMG
-- 📍 **Location:** MH, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Cloud Service Consultant](https://in.indeed.com/viewjob?jk=344763d602be62b3) — FUTURES AND CAREERS
-- 📍 **Location:** HR, India
-- 💰 **Salary:** $400k–$800k/yr
-- **Work mode:** On-site
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-28
-
-### [Consultant - Value Creation](https://in.indeed.com/viewjob?jk=cdc693b3de49209e) — KPMG
-- 📍 **Location:** MH, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-28
-
-### [Business Operations Associate](https://in.indeed.com/viewjob?jk=57ee4de3403185f4) — SparkRex Technologies
-- 📍 **Location:** Remote, India
-- 💰 **Salary:** $15k–$20k/mo
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Business Development Internship](https://in.indeed.com/viewjob?jk=f1619310b9776b8d) — MILK SIPPY LLP
-- 📍 **Location:** MH, India
-- 💰 **Salary:** $12k–$20k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Business Development Associate Intern](https://in.indeed.com/viewjob?jk=e40e1910bfa1ebc6) — Weskill
-- 📍 **Location:** Remote, India
-- 💰 **Salary:** $10k–$15k/mo
-- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime, internship
 - 🕒 **Posted:** 2026-12-29
 
-### [Business Development Intern](https://in.indeed.com/viewjob?jk=3ce8b7cfc0b51b58) — Array management 
-- 📍 **Location:** RJ, India
-- 💰 **Salary:** $7000–$8000/mo
+### [Fraud Data Analyst - Rule Analytics & Optimization](https://in.indeed.com/viewjob?jk=316447f6e56f7aa5) — U.S. Bank
+- 📍 **Location:** TN, India
 - **Work mode:** On-site
-- **Job type:** internship
+- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [Business Development Intern](https://in.indeed.com/viewjob?jk=08c119a905a3c3dd) — Rajlaxmi Solution Private Limited
+### [Business Analyst Intern](https://in.indeed.com/viewjob?jk=72e6b54b9e647360) — HackerKernel IT Services
+- 📍 **Location:** MP, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Fraud Data Analyst - Authentication Strategy](https://in.indeed.com/viewjob?jk=54a560214ad1d69b) — U.S. Bank
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Technical Business Analyst](https://in.indeed.com/viewjob?jk=c1b7e7adcc4544bd) — CHOICE FORCE INFOTECH PVT LTD
+- 📍 **Location:** WB, India
+- 💰 **Salary:** $360k–$480k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Data Analyst - Counter Party Credit Risk](https://in.indeed.com/viewjob?jk=ad10444403b05146) — Luxoft
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Analyst - Securitization](https://in.indeed.com/viewjob?jk=09a059e499fe5607) — Luxoft
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Fraud Data Analyst - Model Monitoring & Validation](https://in.indeed.com/viewjob?jk=eda9a0fcaab618cf) — U.S. Bank
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Analyst](https://in.indeed.com/viewjob?jk=e26e8137b79a1084) — DIRGHASUTRAM SOLUTIONS PRIVATE LIMITED
+- 📍 **Location:** WB, India
+- 💰 **Salary:** $25k–$60k/mo
+- **Work mode:** On-site
+- **Job type:** parttime, fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Analyst](https://in.indeed.com/viewjob?jk=c24120434cb2b8bc) — IFCC Private Limited
+- 📍 **Location:** TN, India
+- 💰 **Salary:** $23k–$1550k/mo
+- **Work mode:** On-site
+- **Job type:** parttime, fulltime, internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Opening for Business Analyst / Pre-Sales Executive](https://in.indeed.com/viewjob?jk=4c15ceb66761e124) — Cloudnausor Technologies Pvt Ltd
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $25k–$50k/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Analyst (Work from Office)](https://in.indeed.com/viewjob?jk=a82fdf6d6c5006af) — Gephels
 - 📍 **Location:** MH, India
-- 💰 **Salary:** $5000–$12k/mo
 - **Work mode:** On-site
-- **Job type:** internship
 - 🕒 **Posted:** 2026-12-29
 
-### [Business Development Intern](https://in.indeed.com/viewjob?jk=59d61bf75e0a15d1) — Adonmo Private Limited
-- 📍 **Location:** TS, India
-- 💰 **Salary:** $10k–$12k/mo
+### [Business Analyst](https://in.indeed.com/viewjob?jk=0fbdda01097d6de7) — Connect to learn
+- 📍 **Location:** WB, India
+- 💰 **Salary:** $10k–$15k/mo
 - **Work mode:** On-site
-- **Job type:** internship
+- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [Business Development Intern](https://in.indeed.com/viewjob?jk=451872ed063b5f55) — HaleForm Technology Solutions Private Limited
+### [Business Analyst](https://in.indeed.com/viewjob?jk=4f7cc3d936490024) — Emizen Tech Private Limited
+- 📍 **Location:** RJ, India
+- 💰 **Salary:** $10k–$15k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Analyst - IT](https://in.indeed.com/viewjob?jk=621efdc48c95318a) — SentientGeeks
+- 📍 **Location:** WB, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Analyst - Securitization](https://in.indeed.com/viewjob?jk=8063d3e9420c6270) — Luxoft
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Analyst (Kolkata)](https://in.indeed.com/viewjob?jk=832876948ef485dc) — Lexplosion
+- 📍 **Location:** WB, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Analyst](https://in.indeed.com/viewjob?jk=815122b58bde4ef2) — Colruyt IT Consultancy India
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Mutual funds- Operation and Data Analyst](https://in.indeed.com/viewjob?jk=f95cad29436425a6) — Cybrilla Technologies
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [AI Executive / AI Business Analyst](https://in.indeed.com/viewjob?jk=55eeeb1ba4822f92) — CREATIVE COMMUNICATION
 - 📍 **Location:** UP, India
-- 💰 **Salary:** $5000–$8000/mo
+- 💰 **Salary:** $12k–$18k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Data Engineer](https://in.indeed.com/viewjob?jk=da5d75416e66e3aa) — Wipro
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Data Engineer](https://in.indeed.com/viewjob?jk=0e470bc8475eb133) — mPhatek
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Azure Data Engineer](https://in.indeed.com/viewjob?jk=c624aa712b96bfc5) — LTM
+- 📍 **Location:** KA, India
+- 💰 **Salary:** $1800k–$2200k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Developer IT - Data Engineer](https://in.indeed.com/viewjob?jk=5fc625cd46e3ae5c) — Medline Industries
+- 📍 **Location:** MH, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Python Data Engineer](https://in.indeed.com/viewjob?jk=d377ffb0c694341e) — NatWest Group
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Jr. Data Engineer](https://in.indeed.com/viewjob?jk=5934b8cc17674489) — Sculptsoft
+- 📍 **Location:** GJ, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Sr. Data Engineer](https://in.indeed.com/viewjob?jk=f9c877fffcf9597f) — Medline Industries
+- 📍 **Location:** MH, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Data Engineer](https://in.indeed.com/viewjob?jk=d87e7b7c0875a4d1) — Loyalytics Consulting
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Data Engineer I, Data Engineer RBS](https://in.indeed.com/viewjob?jk=3d06365b2a1415d5) — Amazon.com
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineer](https://in.indeed.com/viewjob?jk=837809a1c11b0a66) — Freshers
+- 📍 **Location:** RJ, India
+- 💰 **Salary:** $977k–$3000k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Data Engineer II](https://in.indeed.com/viewjob?jk=76f2a995c4379a4b) — Disney (India) Private Limited
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Data Engineer - AWS](https://in.indeed.com/viewjob?jk=5b3d26b805ff2f46) — 10decoders
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [AWS Data Engineer](https://in.indeed.com/viewjob?jk=d80dff6f138ebca2) — Orange Mantra
+- 📍 **Location:** Remote, India
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Lead Data Engineer 4C](https://in.indeed.com/viewjob?jk=f15475e144929db1) — Genpact
+- 📍 **Location:** MH, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineer](https://in.indeed.com/viewjob?jk=efa7ba361becdac5) — Grace Renewable Energy
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $20k–$25k/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Developer](https://in.indeed.com/viewjob?jk=7a1ea6af52bcc8aa) — iSpider Software Solutions
+- 📍 **Location:** PY, India
+- 💰 **Salary:** $10k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineer](https://in.indeed.com/viewjob?jk=a713f5d9f5198462) — Pitney Bowes
+- 📍 **Location:** MH, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineer I](https://in.indeed.com/viewjob?jk=c8911ea81c2363fc) — Equifax
+- 📍 **Location:** KL, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Development Engineer (SDE) (Entry level)](https://in.indeed.com/viewjob?jk=7d65b4d5723084db) — Panaro Tech
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Junior Software Engineer](https://in.indeed.com/viewjob?jk=2fd040c2e2e2f5d7) — Quest Innovative solutions Pvt ltd Kochi
+- 📍 **Location:** KL, India
+- 💰 **Salary:** $16k–$30k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Developer](https://in.indeed.com/viewjob?jk=2290621b1e889809) — Digicomm Semiconductor
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineer II](https://in.indeed.com/viewjob?jk=c5317f8ac64524a2) — SEI Investments
+- 📍 **Location:** WB, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineer](https://in.indeed.com/viewjob?jk=c180035dbf4c8b99) — Infor
+- 📍 **Location:** TS, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Specialist Software Engineer](https://in.indeed.com/viewjob?jk=a1bbe5b84164262f) — Société Générale
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Workday Consultant](https://in.indeed.com/viewjob?jk=dc2af6aa9ea9cd50) — VWorker Solutions India Pvt Ltd
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $30k/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** parttime, contract
+- 🕒 **Posted:** 2026-12-29
+
+### [Consultant - Tutor](https://in.indeed.com/viewjob?jk=a7da9a4c2d93cfa0) — thf
+- 📍 **Location:** UP, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Consultant](https://in.indeed.com/viewjob?jk=cfa0351ffcb6b3f5) — Sparsh IVF Hospital
+- 📍 **Location:** RJ, India
+- 💰 **Salary:** $80k–$120k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [SAP FINANCE CONSULTANT](https://in.indeed.com/viewjob?jk=545bbc173dd2792f) — Luxten Technology
+- 📍 **Location:** KA, India
+- 💰 **Salary:** $44k–$120k/mo
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-29
+
+### [Consultant Pediatrician](https://in.indeed.com/viewjob?jk=069670c2bfa34d8b) — Satyaprabha Hospital
+- 📍 **Location:** JH, India
+- 💰 **Salary:** $70k–$100k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [SAP MM/WM Consultant](https://in.indeed.com/viewjob?jk=e2d76a5857ae0592) — BURAK METERING PRIVATE LIMITED
+- 📍 **Location:** MH, India
+- 💰 **Salary:** $500k–$800k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Travel Sales Consultant I Night Shift](https://in.indeed.com/viewjob?jk=34d9c400371c9414) — Travel Window
+- 📍 **Location:** CH, India
+- 💰 **Salary:** $50k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Remote Software Sales Consultant](https://in.indeed.com/viewjob?jk=b4ccb592e9e69100) — Digital Marketing Doctor
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $10k–$30k/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [SAP MM Functional Consultant](https://in.indeed.com/viewjob?jk=cd2e8ce701629903) — Sopra Steria
+- 📍 **Location:** UP, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Consultant Clinical Haematologist](https://in.indeed.com/viewjob?jk=30ad4405a94ee443) — Vadamalayan Hospital
+- 📍 **Location:** TN, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Junior Technical Consultant](https://in.indeed.com/viewjob?jk=22d18912298a7aaa) — Strada
+- 📍 **Location:** TS, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-29
+
+### [Consultant](https://in.indeed.com/viewjob?jk=268cad4683451c99) — KPMG
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-28
+
+### [Consultant Pricing - Gurgaon](https://in.indeed.com/viewjob?jk=e66f769ea4a258ab) — KPMG
+- 📍 **Location:** HR, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-28
+
+### [Consultant - Business Valuation](https://in.indeed.com/viewjob?jk=33f679581d36cfe0) — KPMG
+- 📍 **Location:** HR, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-28
+
+### [Associate Consultant Fund](https://in.indeed.com/viewjob?jk=364048163fade31b) — KPMG
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-28
+
+### [KGS - Resource Management - Consultant - Bangalore](https://in.indeed.com/viewjob?jk=3ac80c3c85fb2230) — KPMG
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-28
+
+### [Associate Consultant-Finance Transformation - Gurgaon](https://in.indeed.com/viewjob?jk=2d6cb9c6a28ce925) — KPMG
+- 📍 **Location:** HR, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-28
+
+### [Consultant-VM](https://in.indeed.com/viewjob?jk=8e4dd429854f38ce) — KPMG
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-28
+
+### [Founder's Office](https://in.indeed.com/viewjob?jk=3fc000f5da073eb9) — Bolna AI
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Founder's office intern](https://in.indeed.com/viewjob?jk=c10a04ce3a1181ea) — Yourgotosurvey
+- 📍 **Location:** DL, India
+- 💰 **Salary:** $3000–$4000/mo
+- **Work mode:** On-site
+- **Job type:** parttime, contract, internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Founder Office Intern](https://in.indeed.com/viewjob?jk=5e54cf9b6b2849d2) — WebEarl Technologies Pvt Ltd
+- 📍 **Location:** GJ, India
+- 💰 **Salary:** $8000/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Sales Associate Intern – Founder's Office](https://in.indeed.com/viewjob?jk=581df59a5eac55dd) — ZORRRO DELIVERY
+- 📍 **Location:** WB, India
+- 💰 **Salary:** $10k–$20k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime, internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Head - Business Operations](https://in.indeed.com/viewjob?jk=e6a36ed959cc4af4) — Ambizen Intellect
+- 📍 **Location:** OR, India
+- 💰 **Salary:** $22k–$40k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Internship](https://in.indeed.com/viewjob?jk=350ad841d6c0b8cf) — ROI Boosters
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $12k/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Intern](https://in.indeed.com/viewjob?jk=f9793003e5d64a37) — Janmalekh
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $1–$10k/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Intern](https://in.indeed.com/viewjob?jk=ea84bb0d4b7b321e) — Yhills
+- 📍 **Location:** KA, India
+- 💰 **Salary:** $20k–$44k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [International Admissions & Business Development Intern](https://in.indeed.com/viewjob?jk=3828624d367fc042) — Ryaneet Educations
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $3000–$4000/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime, contract, internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Intern](https://in.indeed.com/viewjob?jk=06791062a2000e4b) — Yourgotosurvey
+- 📍 **Location:** DL, India
+- 💰 **Salary:** $3000–$4000/mo
+- **Work mode:** On-site
+- **Job type:** parttime, contract, internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Intern](https://in.indeed.com/viewjob?jk=f0c1f198bfaf1cac) — Zariya
+- 📍 **Location:** CH, India
+- 💰 **Salary:** $5000–$10k/mo
 - **Work mode:** On-site
 - **Job type:** internship
-- 🕒 **Posted:** 2026-12-28
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Intern](https://in.indeed.com/viewjob?jk=31a3c7279aab36ac) — Universal Media
+- 📍 **Location:** MH, India
+- 💰 **Salary:** $10k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime, internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Intern (Kannada)](https://in.indeed.com/viewjob?jk=cf01fea87cb14703) — Apno ke Care
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $5000–$9000/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Intern](https://in.indeed.com/viewjob?jk=170f61c3b4946ccc) — BTW Visa Services India Pvt Ltd
+- 📍 **Location:** MH, India
+- 💰 **Salary:** $5000–$7000/mo
+- **Work mode:** On-site
+- **Job type:** fulltime, internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Intern](https://in.indeed.com/viewjob?jk=ea32dc17b72e34a3) — Rajlaxmi Solution Private Limited
+- 📍 **Location:** MH, India
+- 💰 **Salary:** $8000–$15k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime, internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Global Business Development Intern](https://in.indeed.com/viewjob?jk=22654c70a13283b7) — Frigate Engineering Services
+- 📍 **Location:** TN, India
+- 💰 **Salary:** $5000–$10k/mo
+- **Work mode:** On-site
+- **Job type:** internship
+- 🕒 **Posted:** 2026-12-29
+
+### [Business Development Intern](https://in.indeed.com/viewjob?jk=ff2cf1463678e59b) — Nexsoft Technologies (opc) pvt ltd
+- 📍 **Location:** UP, India
+- 💰 **Salary:** $5000–$10k/mo
+- **Work mode:** On-site
+- **Job type:** internship
+- 🕒 **Posted:** 2026-12-29
