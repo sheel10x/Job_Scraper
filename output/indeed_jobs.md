@@ -1,159 +1,149 @@
 # 🟦 Indeed — India Roles
-*Last updated: 2027-01-01 10:20 UTC*
+*Last updated: 2027-01-01 21:51 UTC*
 
-**25 new role(s)** since last run · 52 total in last 24h
+**23 new role(s)** since last run · 38 total in last 24h
 
-### [Business Analyst -](https://in.indeed.com/viewjob?jk=7fc3341a773f15da) — EXL Service
-- 📍 **Location:** HR, India
+### [Data Analyst & Support](https://in.indeed.com/viewjob?jk=df54a01fa7908858) — Kyzer Software
+- 📍 **Location:** MH, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2027-01-01
+
+### [Lead Data Analyst](https://in.indeed.com/viewjob?jk=f3768540247ddc38) — S&P Global
+- 📍 **Location:** TS, India
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2027-01-01
 
-### [Data Analyst Trainer](https://in.indeed.com/viewjob?jk=a1452f2b525a2470) — Growthvik Technologies, Mohali
+### [Software Engineer (Java)](https://in.indeed.com/viewjob?jk=429a30bbb38f1193) — Newgen Software Technologies
+- 📍 **Location:** MH, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2027-01-01
+
+### [Software Engineer III- Java AWS](https://in.indeed.com/viewjob?jk=4e20d3205ab00383) — JPMorganChase
+- 📍 **Location:** TS, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Software Engineer III-Digital Accessibility Tester](https://in.indeed.com/viewjob?jk=0d7d5527211a43ff) — JPMorganChase
+- 📍 **Location:** MH, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Lead Software Engineer- Infrastructure Platforms](https://in.indeed.com/viewjob?jk=75827e6ac3dde85d) — JPMorganChase
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Lead Software Engineer-Java Backend / Full Stack Engineering](https://in.indeed.com/viewjob?jk=f5ac01e3557e613e) — JPMorganChase
+- 📍 **Location:** KA, India
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Software Developer](https://in.indeed.com/viewjob?jk=3f2191007e865e30) — Ispier Tech Private Limited
 - 📍 **Location:** PB, India
-- 💰 **Salary:** $10k/mo
+- 💰 **Salary:** $30k–$40k/mo
 - **Work mode:** On-site
-- **Job type:** parttime
+- **Job type:** fulltime
 - 🕒 **Posted:** 2027-01-01
 
-### [Sr. Business Analyst](https://in.indeed.com/viewjob?jk=729ba8da3a5619cb) — Violet Infosystems Private Limited
+### [Software Engineer II (Performance Engineering, Dynatrace, Splunk, Jmeter, Java)](https://in.indeed.com/viewjob?jk=1da4fab8e9e96f48) — Mastercard
 - 📍 **Location:** MH, India
-- 💰 **Salary:** $500k–$1000k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2027-01-01
 
-### [Azure Data Engineer](https://in.indeed.com/viewjob?jk=63d08bb7eb55b2ea) — ViEntitydata Technologies
-- 📍 **Location:** TN, India
-- 💰 **Salary:** $1500k–$2000k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2027-01-01
-
-### [Software Development Engineer in Test (SDET)](https://in.indeed.com/viewjob?jk=89f2c319da8ef5ba) — Recruitment Smart Technologies
+### [SAP FICO Consultant](https://in.indeed.com/viewjob?jk=7f271e9b521410b3) — Epnovate Technology Pvt. Ltd.
 - 📍 **Location:** GJ, India
-- 💰 **Salary:** $600k–$1400k/yr
+- 💰 **Salary:** $15k–$30k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2027-01-01
 
-### [Software Engineer - Microsoft 365](https://in.indeed.com/viewjob?jk=af7d7f121e532855) — YASH Technologies
-- 📍 **Location:** MH, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-31
-
-### [Technical Consultant – Migration Engineer (Devices Tenant Migration)](https://in.indeed.com/viewjob?jk=e1e87242b420dfe5) — Kyndryl
-- 📍 **Location:** MH, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [Software Development Engineer, RBS Tech](https://in.indeed.com/viewjob?jk=611f659bdeebc960) — Amazon.com
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [Specialist Software Engineer](https://in.indeed.com/viewjob?jk=00c9f35ba4953edc) — Société Générale
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2027-01-01
-
-### [Software Engineer – PHP](https://in.indeed.com/viewjob?jk=9afdef193c128052) — Talentica Software India
-- 📍 **Location:** MH, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-31
-
-### [Consultant Doctor](https://in.indeed.com/viewjob?jk=4fb4cfb97bd186d6) — Praba's VCARE health clinic Pvt ltd
-- 📍 **Location:** TN, India
-- 💰 **Salary:** $32k–$40k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2027-01-01
-
-### [PLM Windchill Consultant](https://in.indeed.com/viewjob?jk=a413ce6f538ac347) — Infosys
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2027-01-01
-
-### [Consultant](https://in.indeed.com/viewjob?jk=46a62fe6e8bd8ab0) — Orthomedd Hospital
+### [Group Travel Sales Consultant](https://in.indeed.com/viewjob?jk=2bf8ae2d0a34ce73) — AKVM Solutions Private Limited
 - 📍 **Location:** HR, India
-- 💰 **Salary:** $633k–$1860k/yr
+- 💰 **Salary:** $70k–$80k/mo
 - **Work mode:** On-site
-- **Job type:** parttime, fulltime
+- **Job type:** fulltime
 - 🕒 **Posted:** 2027-01-01
 
-### [PLM Flex Consultant](https://in.indeed.com/viewjob?jk=ddb724942ddb2040) — Infosys
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
+### [Pharma Consultant](https://in.indeed.com/viewjob?jk=43a32085d6dfb9b5) — Aizilus Technologies
+- 📍 **Location:** Remote, India
+- **Work mode:** Remote in-state eligible
+- **Job type:** parttime, fulltime, contract
 - 🕒 **Posted:** 2027-01-01
 
-### [Freelance Sales Consultant](https://in.indeed.com/viewjob?jk=7e50c486c193b282) — Nexus Visa International
+### [Consultant Orthopaedic](https://in.indeed.com/viewjob?jk=10a0b51e58be4c39) — montez
+- 📍 **Location:** TS, India
+- 💰 **Salary:** $150k–$250k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [International Consultant](https://in.indeed.com/viewjob?jk=1747e02b3d40a827) — Foodlink
 - 📍 **Location:** GJ, India
-- 💰 **Salary:** $30k/mo
+- 💰 **Salary:** $50k–$55k/mo
 - **Work mode:** On-site
-- **Job type:** parttime, contract
+- **Job type:** fulltime
 - 🕒 **Posted:** 2027-01-01
 
-### [LIMS Consultant](https://in.indeed.com/viewjob?jk=325ef2508287cd2f) — Infosys
+### [Marathi Annotation - Consultant](https://in.indeed.com/viewjob?jk=884dfc7101ac0117) — DCG Data-Core Systems (India) Pvt. Ltd.
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $12k–$15k/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** contract
+- 🕒 **Posted:** 2027-01-01
+
+### [Consultant Neurologist](https://in.indeed.com/viewjob?jk=b1d1a1be48c3f02c) — montez
+- 📍 **Location:** TS, India
+- 💰 **Salary:** $200k–$300k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [SAP CPI Consultant (L1 / L2 / L3)](https://in.indeed.com/viewjob?jk=fe28fe03f580d386) — Advancesoft India Pvt Ltd.
+- 📍 **Location:** TS, India
+- 💰 **Salary:** $400k–$1800k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [SAP PP Consultant](https://in.indeed.com/viewjob?jk=6f76a58ed91bdda7) — Epnovate Technology Pvt. Ltd.
+- 📍 **Location:** GJ, India
+- 💰 **Salary:** $15k–$25k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Associate Consultant](https://in.indeed.com/viewjob?jk=12a28d8443aaf938) — Narayana Health
+- 📍 **Location:** WB, India
+- **Work mode:** On-site
+- 🕒 **Posted:** 2027-01-01
+
+### [Oracle Cloud PLM Associate Consultant](https://in.indeed.com/viewjob?jk=640ec74e8da3d8ea) — Infosys
 - 📍 **Location:** KA, India
 - **Work mode:** On-site
 - 🕒 **Posted:** 2027-01-01
 
-### [Ayurveda Consultant doctor](https://in.indeed.com/viewjob?jk=31dc7ef84ce8f9ec) — Vedicure Wellness Clinics and Hospital
-- 📍 **Location:** MH, India
-- 💰 **Salary:** $30k–$35k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [Consultant Anaesthesiologist](https://in.indeed.com/viewjob?jk=b8c88c57901197b9) — Sooriya Hospital
-- 📍 **Location:** TN, India
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [MOSIP & SME Consultant](https://in.indeed.com/viewjob?jk=eee09d4e25dfc8a5) — National Institute for Smart Government
-- 📍 **Location:** DL, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-31
-
-### [Travel Sales Consultant](https://in.indeed.com/viewjob?jk=060aaf449ef24628) — Travel Empire
-- 📍 **Location:** HR, India
-- 💰 **Salary:** $20k–$46k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [Telecaller cum Wellness Consultant](https://in.indeed.com/viewjob?jk=d3f7b0dbed906c84) — Ayurteen Wellness Centre
-- 📍 **Location:** MP, India
-- 💰 **Salary:** $12k–$20k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [Ayurvedic Consultant](https://in.indeed.com/viewjob?jk=acd52114a2b014fa) — ReaserachAyu
-- 📍 **Location:** MH, India
-- 💰 **Salary:** $50k–$80k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-31
-
-### [Workday Integration Consultant](https://in.indeed.com/viewjob?jk=38741cabff72e0ae) — UST
+### [Associate Project Consultant – Delivery & Functional (AI-Enabled)](https://in.indeed.com/viewjob?jk=abe54cd14b8f7d66) — WEQ Technologies
 - 📍 **Location:** MH, India
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-31
-
-### [Business Development Intern](https://in.indeed.com/viewjob?jk=fbf88f0079b8232a) — ACT T CONNECT PVT LTD
-- 📍 **Location:** MP, India
-- 💰 **Salary:** $5000–$10k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime, internship
+- **Job type:** fulltime
 - 🕒 **Posted:** 2027-01-01
 
-### [Business Development Intern](https://in.indeed.com/viewjob?jk=d8edf5ac28e2dcec) — KONVERTO FURNITURE SOLUTIONS PRIVATE LIMITED
-- 📍 **Location:** TN, India
-- 💰 **Salary:** $12k–$18k/mo
+### [Consultant Cardiologist](https://in.indeed.com/viewjob?jk=0eb374d0511f05a6) — montez
+- 📍 **Location:** TS, India
+- 💰 **Salary:** $200k–$300k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Founder's Office Associate](https://in.indeed.com/viewjob?jk=b92206808479f9ee) — Samurai Labs
+- 📍 **Location:** CT, India
+- 💰 **Salary:** $10k–$15k/mo
+- **Work mode:** On-site
+- **Job type:** internship
 - 🕒 **Posted:** 2027-01-01
