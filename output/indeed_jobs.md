@@ -1,74 +1,115 @@
 # 🟦 Indeed — India Roles
-*Last updated: 2027-01-02 02:57 UTC*
+*Last updated: 2027-01-02 10:54 UTC*
 
-**12 new role(s)** since last run · 47 total in last 24h
+**16 new role(s)** since last run · 37 total in last 24h
 
-### [Data Engineer, Absence Index](https://in.indeed.com/viewjob?jk=d65e588e469f1eed) — Broadcastwell
+### [Cloud Data Engineer](https://in.indeed.com/viewjob?jk=323bd60839959396) — Quantmatrix AI Solutions
+- 📍 **Location:** MH, India
+- 💰 **Salary:** $600k–$1200k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-02
+
+### [Software Developer Engineer](https://in.indeed.com/viewjob?jk=5de7da9010faf1bd) — CWI studio
 - 📍 **Location:** Remote, India
-- 💰 **Salary:** $2000k–$2800k/yr
+- 💰 **Salary:** $20k–$20k/mo
 - **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2027-01-01
+- 🕒 **Posted:** 2027-01-02
 
-### [Data Engineer III](https://in.indeed.com/viewjob?jk=6d142c05c70e6de6) — JPMorganChase
-- 📍 **Location:** MH, India
+### [Technical Lead – Software Engineering](https://in.indeed.com/viewjob?jk=85a17ce789190325) — Aethryn
+- 📍 **Location:** GJ, India
+- 💰 **Salary:** $2200k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2027-01-01
+- 🕒 **Posted:** 2027-01-02
 
-### [Specialist Software Engineer](https://in.indeed.com/viewjob?jk=578fa1f97e80f34f) — Société Générale
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2027-01-01
-
-### [Implementation Consultant and Integration Developer](https://in.indeed.com/viewjob?jk=9d0a183043d806dc) — Infosys
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2027-01-01
-
-### [Real Estate Consultant](https://in.indeed.com/viewjob?jk=20dac10bd866f805) — Isha Homes
-- 📍 **Location:** TN, India
-- 💰 **Salary:** $200k/mo
-- **Work mode:** On-site
-- **Job type:** parttime, fulltime
-- 🕒 **Posted:** 2027-01-01
-
-### [Biztalk Mid-Level Consultant](https://in.indeed.com/viewjob?jk=e1c6dbae2bf82795) — Infosys
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2027-01-01
-
-### [Clarizen Consultant](https://in.indeed.com/viewjob?jk=c28abd9a37b3fa2e) — Infosys
-- 📍 **Location:** KA, India
-- **Work mode:** On-site
-- 🕒 **Posted:** 2027-01-01
-
-### [Consultant – Obstetrics & Gynaecology (OBG) - Bhopal, Madhya Pradesh](https://in.indeed.com/viewjob?jk=b5aba2a1c8f962e3) — vitality Healthcare
+### [Consultant Gynaecologist](https://in.indeed.com/viewjob?jk=7773d54bd440430c) — t & p Medconcept Pvt Ltd
 - 📍 **Location:** MP, India
+- 💰 **Salary:** $300k–$450k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2027-01-01
+- 🕒 **Posted:** 2027-01-02
 
-### [Consultant Radiologist- Part Time](https://in.indeed.com/viewjob?jk=149a0a143b620f7c) — Jain Hospital
-- 📍 **Location:** DL, India
-- 💰 **Salary:** $60k–$80k/mo
+### [Dental Mapping and Digitisation Consultant](https://in.indeed.com/viewjob?jk=639b3ec562074fa8) — VISIT Internet Pvt. Ltd.
+- 📍 **Location:** UP, India
+- 💰 **Salary:** $30k–$35k/mo
 - **Work mode:** On-site
-- **Job type:** parttime
-- 🕒 **Posted:** 2027-01-01
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-02
 
-### [Zoho Finance Consultant](https://in.indeed.com/viewjob?jk=c8f62d26b9031e90) — EVA Software Solutions
+### [Consultant Pediatrician](https://in.indeed.com/viewjob?jk=7a2129c6cc9a6763) — Q Plus Security Service Pvt. Ltd.
+- 📍 **Location:** MP, India
+- 💰 **Salary:** $200k–$250k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-02
+
+### [Travel Consultant](https://in.indeed.com/viewjob?jk=4e99df0f9a4c9a63) — passportblu
 - 📍 **Location:** MH, India
-- 💰 **Salary:** $9200–$47k/mo
+- 💰 **Salary:** $18k–$35k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2027-01-01
+- 🕒 **Posted:** 2027-01-02
 
-### [SAP PLM Functional Associate Consultant](https://in.indeed.com/viewjob?jk=b109be8997654b35) — Infosys
-- 📍 **Location:** KA, India
+### [Tele Consultant](https://in.indeed.com/viewjob?jk=cc60763631af9786) — Research Ayu
+- 📍 **Location:** MH, India
+- 💰 **Salary:** $30k–$50k/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2027-01-01
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-02
 
-### [LIMS Consultant](https://in.indeed.com/viewjob?jk=325ef2508287cd2f) — Infosys
-- 📍 **Location:** KA, India
+### [Consultant Physician (MD/DNB General Medicine)](https://in.indeed.com/viewjob?jk=bf3e5a82f02a6ba7) — SDDM Hospital
+- 📍 **Location:** JK, India
 - **Work mode:** On-site
-- 🕒 **Posted:** 2027-01-01
+- **Job type:** fulltime, contract
+- 🕒 **Posted:** 2027-01-02
+
+### [Hyper Local Sales Consultant, Jharsuguda](https://in.indeed.com/viewjob?jk=2a82d48f9241fe56) — Infinity Hyundai
+- 📍 **Location:** OR, India
+- 💰 **Salary:** $18k–$20k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-02
+
+### [Consultant Radiologist – Varicose Veins Focus](https://in.indeed.com/viewjob?jk=959d5b28027c0cc0) — The Vein Center
+- 📍 **Location:** MH, India
+- 💰 **Salary:** $250k–$350k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-02
+
+### [Food Technologist & QA Consultant](https://in.indeed.com/viewjob?jk=2579a899d2fec26e) — SVR Tradeindia
+- 📍 **Location:** RJ, India
+- 💰 **Salary:** $20k–$50k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-02
+
+### [Founder's Office – Creative & Social Media Generalist](https://in.indeed.com/viewjob?jk=2bcd07c96084eb0c) — Kribster Media Pvt. Ltd.
+- 📍 **Location:** KA, India
+- 💰 **Salary:** $10k–$30k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-02
+
+### [Business Development Associate Intern](https://in.indeed.com/viewjob?jk=e3855663702f1727) — Leadwoo
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $8000–$12k/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** internship
+- 🕒 **Posted:** 2027-01-02
+
+### [Business Development Intern](https://in.indeed.com/viewjob?jk=5379638f1cb40c45) — Tech2Globe Web Solutions LLP
+- 📍 **Location:** UP, India
+- 💰 **Salary:** $10k–$20k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-02
+
+### [Sales consultant](https://in.indeed.com/viewjob?jk=3b1da8f13f021793) — AsystemConsulting
+- 📍 **Location:** Remote, India
+- 💰 **Salary:** $9300–$12k/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** internship
+- 🕒 **Posted:** 2027-01-02
